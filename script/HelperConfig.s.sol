@@ -2,7 +2,7 @@
 pragma solidity ^0.8.19;
 
 import {MockV3Aggregator} from "../test/mock/MockV3Aggregator.sol";
-import {Script, console2} from "forge-std/Script.sol";
+import {Script, console2} from "../lib/forge-std/src/Script.sol";
 
 abstract contract CodeConstants {
     uint8 public constant DECIMALS = 8;

@@ -21,3 +21,5 @@ docs/
 zkout/
 
 .DS_Store
+
+lib/

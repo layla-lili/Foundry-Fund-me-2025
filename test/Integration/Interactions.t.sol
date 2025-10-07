@@ -19,7 +19,7 @@ contract InteractionsTest is Test {
 
     function setUp() external {
         deployFundMe = new DeployFundMe();
-        fundMe = deployFundMe.run();
+        (fundMe, ) = deployFundMe.run();
         vm.deal(alice, STARTING_USER_BALANCE);
     }
 
